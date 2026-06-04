@@ -1,24 +1,4 @@
 <!DOCTYPE html>
-<html>
-<body>
-
-<h1>IT WORKS</h1>
-
-</body>
-</html>
-<!DOCTYPE html>
-<html>
-<head>
-<title>Page Title</title>
-</head>
-<body>
-
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
-
-</body>
-</html>
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -28,37 +8,49 @@
         body {
             font-family: Arial, sans-serif;
             margin: 0;
-            background: #eef2f7;
+            background: #f4f7fb;
+            color: #111;
         }
 
         header {
-            background: #111827;
+            background: linear-gradient(135deg, #111827, #1f2937);
             color: white;
             text-align: center;
-            padding: 50px;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
         }
 
         header p {
-            color: #9ca3af;
+            margin-top: 10px;
+            color: #cbd5e1;
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
         }
 
         section {
             background: white;
-            margin: 20px auto;
-            padding: 20px;
-            width: 80%;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
         }
 
         h2 {
-            color: #111827;
+            color: #1e3a8a;
             border-left: 5px solid #2563eb;
             padding-left: 10px;
         }
 
         h3 {
-            color: #1f2937;
+            color: #111827;
+            margin-top: 15px;
         }
 
         ul {
@@ -66,12 +58,17 @@
         }
 
         li {
-            margin: 5px 0;
+            margin: 6px 0;
         }
 
-        .highlight {
-            color: #2563eb;
-            font-weight: bold;
+        .tag {
+            display: inline-block;
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 5px 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            margin-top: 5px;
         }
 
         footer {
@@ -79,7 +76,7 @@
             padding: 20px;
             background: #111827;
             color: white;
-            margin-top: 20px;
+            margin-top: 30px;
         }
     </style>
 </head>
@@ -88,58 +85,65 @@
 
 <header>
     <h1>Yusuf Mohamed</h1>
-    <p>Aspiring Cloud Engineer | <span class="highlight">AWS Learner</span></p>
+    <p>Aspiring Cloud Engineer | AWS Learner</p>
+    <span class="tag">HTML</span>
+    <span class="tag">AWS</span>
+    <span class="tag">Cloud Computing</span>
 </header>
 
-<section>
-    <h2>About Me</h2>
-    <p>
-        I am a student learning cloud computing and Amazon Web Services (AWS).
-        I am interested in how companies use cloud systems to run applications,
-        store data, and scale globally.
-    </p>
-</section>
+<div class="container">
 
-<section>
-    <h2>Skills</h2>
-    <ul>
-        <li>HTML & CSS</li>
-        <li>AWS Cloud Fundamentals</li>
-        <li>EC2 Virtual Machines</li>
-        <li>S3 Storage Systems</li>
-        <li>IAM Security Basics</li>
-        <li>Problem Solving</li>
-    </ul>
-</section>
+    <section>
+        <h2>About Me</h2>
+        <p>
+            I am a student learning cloud computing and Amazon Web Services (AWS).
+            My focus is understanding how companies use cloud systems to build,
+            deploy, and scale applications globally.
+        </p>
+    </section>
 
-<section>
-    <h2>AWS Projects</h2>
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML & CSS Basics</li>
+            <li>AWS Cloud Fundamentals</li>
+            <li>EC2 Virtual Machines</li>
+            <li>S3 Storage Systems</li>
+            <li>IAM Security Basics</li>
+            <li>Problem Solving</li>
+        </ul>
+    </section>
 
-    <h3>EC2 Instance Setup</h3>
-    <p>
-        I created and launched an Amazon EC2 virtual server to understand how cloud hosting works.
-    </p>
+    <section>
+        <h2>AWS Projects</h2>
 
-    <h3>S3 Storage System</h3>
-    <p>
-        I learned how Amazon S3 is used for secure cloud storage of files and data.
-    </p>
+        <h3>EC2 Instance Setup</h3>
+        <p>
+            Created and launched an Amazon EC2 virtual server to understand how cloud hosting works in real environments.
+        </p>
 
-    <h3>IAM Security</h3>
-    <p>
-        I explored AWS IAM to understand how permissions and security work in cloud systems.
-    </p>
+        <h3>S3 Storage System</h3>
+        <p>
+            Learned how Amazon S3 is used to store files securely in the cloud for applications and backups.
+        </p>
 
-    <h3>Why AWS</h3>
-    <p>
-        AWS is used globally because it is secure, scalable, and reliable for modern applications.
-    </p>
-</section>
+        <h3>IAM Security</h3>
+        <p>
+            Explored AWS IAM and how permissions control access to cloud services securely.
+        </p>
 
-<section>
-    <h2>Contact</h2>
-    <p>Email: ymoh46176@gmail.com</p>
-</section>
+        <h3>Why AWS</h3>
+        <p>
+            AWS is widely used because it is scalable, secure, and reliable for modern cloud applications.
+        </p>
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+        <p>Email: ymoh46176@gmail.com</p>
+    </section>
+
+</div>
 
 <footer>
     © 2026 Yusuf Mohamed | AWS Cloud Portfolio
